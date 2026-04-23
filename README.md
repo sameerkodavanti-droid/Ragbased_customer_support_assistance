@@ -322,21 +322,6 @@ Retriever / Escalation Router
 LLM Response
 ```
 
----
-
-# 👨‍💻 Internship Evaluation Coverage
-
-| Criteria              | Status |
-| :-------------------- | :----- |
-| HLD                   | ✅     |
-| LLD                   | ✅     |
-| Documentation         | ✅     |
-| RAG Concepts          | ✅     |
-| LangGraph             | ✅     |
-| HITL                  | ✅     |
-
----
-
 # 🏁 Conclusion
 
 This project combines modern AI techniques with structured workflows to create a scalable support assistant that is smarter than traditional chatbots. It retrieves answers from real documents and knows when a human should step in.
