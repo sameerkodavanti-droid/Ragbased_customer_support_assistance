@@ -38,10 +38,7 @@ This project solves that by:
 ```bash
 rag_support_bot/
 ├── app.py
-├── generate_sample_pdf.py
 ├── requirements.txt
-├── .env.example
-├── .gitignore
 │
 ├── data/
 │   └── support_manual.pdf
@@ -62,10 +59,10 @@ rag_support_bot/
 
 # ⚙️ Installation
 
-1.  **Clone Repository**
+1.  **Create folder**
 
     ```bash
-    git clone <your-repo-link>
+    mkdir rag_support_bot
     cd rag_support_bot
     ```
 
